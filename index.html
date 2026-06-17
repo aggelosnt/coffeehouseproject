@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee House — Small Batch Roastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,500;0,600;1,400;1,500&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="container">
+    <a href="#top" class="brand">coffee house</a>
+    <ul class="nav-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#visit">Visit</a></li>
+      <li><a href="#reserve">Reserve</a></li>
+    </ul>
+    <a href="#reserve" class="nav-cta">Reserve a table</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="steam s1" aria-hidden="true"></div>
+  <div class="steam s2" aria-hidden="true"></div>
+  <div class="steam s3" aria-hidden="true"></div>
+  <div class="container hero-inner fade-up">
+    <p class="eyebrow">Small batch roastery — est. 2018</p>
+    <div class="hero-divider"></div>
+    <h1>Coffee, roasted slow.<br><em>Poured with intention.</em></h1>
+    <p class="lede">Every bag is roasted in-house in small batches, every cup pulled by hand. No shortcuts, no syrup-of-the-month gimmicks — just good beans, treated properly.</p>
+    <div class="hero-actions">
+      <a href="#reserve" class="btn btn-primary">Reserve a table</a>
+      <a href="#menu" class="btn btn-ghost">View the menu</a>
+    </div>
+  </div>
+</header>
+
+<section class="menu" id="menu">
+  <div class="container">
+    <div class="section-head fade-up">
+      <p class="eyebrow">On the bar</p>
+      <h2>The menu</h2>
+      <p>A short list, changed with the seasons. Ask your barista what's pouring today — origins rotate weekly.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-cat fade-up">
+        <h3>Espresso</h3>
+        <div class="menu-item">
+          <div class="name-wrap"><span class="name">Single Origin Espresso</span><span class="desc">Rotating origin, pulled short</span></div>
+          <span class="leader"></span><span class="price">$4.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="name-wrap"><span class="name">Cortado</span><span class="desc">Equal parts espresso, steamed milk</span></div>
+          <span class="leader"></span><span class="price">$5.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="name-wrap"><span class="name">Piccolo</span><span class="desc">Short, intense, no filler</span></div>
+          <span class="leader"></span><span class="price">$4.50</span>
+        </div>
+        <div class="menu-item">
+          <div class="name-wrap"><span class="name">Flat White</span><span class="desc">Double ristretto, microfoam</span></div>
+          <span class="leader"></span><span class="price">$5.50</span>
+        </div>
+      </div>
+      <div class="menu-cat fade-up">
+        <h3>Pour Over &amp; Specialty</h3>
+        <div class="menu-item">
+          <div class="name-wrap"><span class="name">Chemex, Single Origin</span><span class="desc">Bright, clean, served in carafe</span></div>
+          <span class="leader"></span><span class="price">$6.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="name-wrap"><span class="name">Brown Butter Latte</span><span class="desc">House brown butter syrup, oat optional</span></div>
+          <span class="leader"></span><span class="price">$6.50</span>
+        </div>
+        <div class="menu-item">
+          <div class="name-wrap"><span class="name">Cardamom Honey Cortado</span><span class="desc">Local honey, fresh cardamom</span></div>
+          <span class="leader"></span><span class="price">$6.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="name-wrap"><span class="name">Cold Brew</span><span class="desc">18-hour steep, served over ice</span></div>
+          <span class="leader"></span><span class="price">$5.50</span>
+        </div>
+      </div>
+      <div class="menu-cat fade-up">
+        <h3>From the Case</h3>
+        <div class="menu-item">
+          <div class="name-wrap"><span class="name">Brown Butter Croissant</span><span class="desc">Baked daily, in-house</span></div>
+          <span class="leader"></span><span class="price">$5.00</span>
+        </div>
+        <div class="menu-item">
+          <div class="name-wrap"><span class="name">Olive Oil Cake</span><span class="desc">Citrus glaze, sea salt</span></div>
+          <span class="leader"></span><span class="price">$5.50</span>
+        </div>
+        <div class="menu-item">
+          <div class="name-wrap"><span class="name">Basque Burnt Cheesecake</span><span class="desc">Slice, served chilled</span></div>
+          <span class="leader"></span><span class="price">$6.00</span>
+        </div>
+      </div>
+      <div class="menu-cat fade-up">
+        <h3>To Take Home</h3>
+        <div class="menu-item">
+          <div class="name-wrap"><span class="name">House Blend, 250g</span><span class="desc">Our everyday roast</span></div>
+          <span class="leader"></span><span class="price">$16</span>
+        </div>
+        <div class="menu-item">
+          <div class="name-wrap"><span class="name">Single Origin, 250g</span><span class="desc">This week's feature</span></div>
+          <span class="leader"></span><span class="price">$19</span>
+        </div>
+        <div class="menu-item">
+          <div class="name-wrap"><span class="name">Pour Over Kit</span><span class="desc">Dripper, filters, bag of beans</span></div>
+          <span class="leader"></span><span class="price">$38</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="container visit">
+    <div class="fade-up">
+      <div class="section-head">
+        <p class="eyebrow">Find us</p>
+        <h2>Visit the shop</h2>
+      </div>
+      <table class="hours-table">
+        <tr><td>Mon — Fri</td><td>07:00 – 18:00</td></tr>
+        <tr><td>Saturday</td><td>08:00 – 17:00</td></tr>
+        <tr><td>Sunday</td><td>08:00 – 15:00</td></tr>
+      </table>
+      <div class="addr">
+        <strong>coffee house</strong>
+        14 Ember Lane, Riverside District
+      </div>
+      <p class="note">Walk-ins always welcome. For parties of four or more, a reservation keeps your table ready.</p>
+    </div>
+    <svg class="cup-art fade-up" viewBox="0 0 240 240" aria-hidden="true">
+      <circle class="ring" cx="120" cy="120" r="108"></circle>
+      <path class="ring" d="M70 95 h90 v55 a45 45 0 0 1 -45 45 h0 a45 45 0 0 1 -45 -45 z"></path>
+      <path class="ring" d="M160 105 h14 a16 16 0 0 1 0 32 h-14"></path>
+      <path class="ring" d="M85 85 q5 -14 0 -22" stroke-linecap="round"></path>
+      <path class="ring" d="M105 85 q5 -14 0 -22" stroke-linecap="round"></path>
+      <path class="ring" d="M125 85 q5 -14 0 -22" stroke-linecap="round"></path>
+    </svg>
+  </div>
+</section>
+
+<section class="reserve" id="reserve">
+  <div class="container">
+    <div class="section-head fade-up" style="margin:0 auto 56px;text-align:center;">
+      <p class="eyebrow" style="text-align:center;">Hold your table</p>
+      <h2>Reserve a table</h2>
+    </div>
+    <div class="ticket fade-up">
+      <span class="stamp">coffee house — N.001</span>
+      <form id="reserveForm">
+        <h2>Book ahead</h2>
+        <p class="sub">We hold reservations for 15 minutes past the booked time.</p>
+        <div class="form-row">
+          <div class="field full">
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Your name" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="date">Date</label>
+            <input id="date" type="date" required>
+          </div>
+          <div class="field">
+            <label for="time">Time</label>
+            <input id="time" type="time" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field full">
+            <label for="party">Party size</label>
+            <select id="party" required>
+              <option value="">Select</option>
+              <option>1</option><option>2</option><option>3</option>
+              <option>4</option><option>5</option><option>6+</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary">Reserve table</button>
+      </form>
+      <div class="confirm" id="confirmMsg">
+        <span class="eyebrow">Table reserved</span>
+        <h2 id="confirmName"></h2>
+        <p id="confirmDetails"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top fade-up">
+      <div class="footer-brand">
+        <a href="#top" class="brand">coffee house</a>
+        <p>A small-batch roastery and café. Good beans, treated properly.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <p>14 Ember Lane</p>
+        <p>Riverside District</p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <p>Mon–Fri 07:00–18:00</p>
+        <p>Sat–Sun 08:00–17:00</p>
+      </div>
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Newsletter</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 coffee house</span>
+      <span>Roasted with intention</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
